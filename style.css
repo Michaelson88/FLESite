@@ -72,6 +72,7 @@ header {
 	font-size: 7px;
 	padding-top: 12px;
 	text-align: center;
+	margin-bottom: 29px;
  }
 
 /* Index Hero Server */
@@ -105,6 +106,10 @@ header {
 	#fig-intro-container img:hover {
 		cursor: pointer;
 		opacity: .9;
+	}
+
+	figcaption {
+		padding: 12px;
 	}
 
 	#article-intro-container {
